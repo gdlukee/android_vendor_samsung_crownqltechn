@@ -3,7 +3,7 @@
   {
     "hw_platform": ["MTP", "Surf"],
     "soc_id": ["321"],
-    "revision": ["0", "1", "2", "3", "4"]
+    "revision": ["0"]
   },
   "ak0991x_0_platform":{
     "owner": "sns_ak0991x",
@@ -52,13 +52,13 @@
     ".orient":{
       "owner": "sns_ak0991x",
       "x":{ "type": "str", "ver": "0",
-        "data": "-y"
+        "data": "+y"
       },
       "y":{ "type": "str", "ver": "0",
         "data": "+x"
       },
       "z":{ "type": "str", "ver": "0",
-        "data": "+z"
+        "data": "-z"
       }
     },
     ".mag":{
@@ -68,76 +68,31 @@
         ".corr_mat":{
           "owner": "sns_ak0991x",
           "0_0":{ "type": "flt", "ver": "0",
-            "data": "0.8827"
+            "data": "1.0"
           },
           "0_1":{ "type": "flt", "ver": "0",
-            "data": "-0.1168"
+            "data": "0.0"
           },
           "0_2":{ "type": "flt", "ver": "0",
-            "data": "0.0115"
+            "data": "0.0"
           },
           "1_0":{ "type": "flt", "ver": "0",
-            "data": "-0.0668"
+            "data": "0.0"
           },
           "1_1":{ "type": "flt", "ver": "0",
-            "data": "1.0107"
+            "data": "1.0"
           },
           "1_2":{ "type": "flt", "ver": "0",
-            "data": "-0.0081"
+            "data": "0.0"
           },
           "2_0":{ "type": "flt", "ver": "0",
-            "data": "0.0031"
+            "data": "0.0"
           },
           "2_1":{ "type": "flt", "ver": "0",
-            "data": "0.0458"
+            "data": "0.0"
           },
           "2_2":{ "type": "flt", "ver": "0",
-            "data": "1.0727"
-          }
-        },
-        ".bias":{
-          "owner": "sns_ak0991x",
-          "x":{ "type": "flt", "ver": "0",
-            "data": "0.0"
-          },
-          "y":{ "type": "flt", "ver": "0",
-            "data": "0.0"
-          },
-          "z":{ "type": "flt", "ver": "0",
-            "data": "0.0"
-          }
-        }
-      },
-      ".fac_cal_2":{
-        "owner": "sns_ak0991x",
-        ".corr_mat":{
-          "owner": "sns_ak0991x",
-          "0_0":{ "type": "flt", "ver": "0",
-            "data": "0.8841"
-          },
-          "0_1":{ "type": "flt", "ver": "0",
-            "data": "-0.1197"
-          },
-          "0_2":{ "type": "flt", "ver": "0",
-            "data": "0.0120"
-          },
-          "1_0":{ "type": "flt", "ver": "0",
-            "data": "-0.0673"
-          },
-          "1_1":{ "type": "flt", "ver": "0",
-            "data": "1.0099"
-          },
-          "1_2":{ "type": "flt", "ver": "0",
-            "data": "-0.0085"
-          },
-          "2_0":{ "type": "flt", "ver": "0",
-            "data": "0.0084"
-          },
-          "2_1":{ "type": "flt", "ver": "0",
-            "data": "0.0464"
-          },
-          "2_2":{ "type": "flt", "ver": "0",
-            "data": "1.0715"
+            "data": "1.0"
           }
         },
         ".bias":{
